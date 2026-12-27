@@ -1,4 +1,4 @@
-# hfc-mikey.github.io
+# mjz-mikey.github.io
 
 Personal site of Saju Suresh (Mikey). Plain HTML, CSS and WebGL, with no build step.
 
@@ -10,4 +10,4 @@ To run it locally: `python3 -m http.server`, then open http://localhost:8000.
 
 ## Publishing
 
-Every push to `main` is checked and then published at https://hfc-mikey.github.io/ by `.github/workflows/deploy.yml`. If a check fails, the live site stays as it was.
+Every push to `main` is checked and then published at https://mjz-mikey.github.io/ by `.github/workflows/deploy.yml`. If a check fails, the live site stays as it was.
